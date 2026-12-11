@@ -1,0 +1,13 @@
+{
+  "display_name": "Đếm số từ",
+  "loading_order": 105,
+  "requires": [],
+  "optional": [],
+  "js": "index.js",
+  "css": "style.css",
+  "author": "Mint0oO",
+  "version": "1.1.1",
+  "homePage": "https://github.com/Despolca/SillyTavernWordCount",
+  "minimum_client_version": "1.13.5",
+  "auto_update": false
+}
